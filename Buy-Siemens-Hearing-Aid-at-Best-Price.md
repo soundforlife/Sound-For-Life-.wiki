@@ -4,20 +4,20 @@ Siemens machine is one of the best <a href="https://www.soundforlife.in/hearing-
 
 Digital hearing aid is lot more effective and safe as compared to analogue one.
 
-Benefits:
+**Benefits:**
 
-Clear Sound:
+**Clear Sound:**
 
 The hearing-aid is like a helping hand for the individuals who are unable to listen properly. Digital Hearing Aids are programmed to yield sound clearly, by filtering noise.
 
-Hear your own Natural Sound:
+**Hear your own Natural Sound:**
 
 Wearer of Siemens Hearing Aid can listen to his/her own natural voice clearly, and can keep control over his/her volume and speech. 
 Easy to use machines:
 
 These hearing aids are much easy to use, you can easily use it without any hassle. Get it fitted by audiologist after which you can remove and wear it whenever you  want. If it gets discharged you can change the battery for continuous use.
 
-What The Company Does:
+**What The Company Does:**
 
 Sound For Life is among the   best hearing Centres in India‎ and has 40+ Centres across country. They provide the Best services at reasonable   Price, Assured Patient Satisfaction, EMI Facility,etc. 
 
