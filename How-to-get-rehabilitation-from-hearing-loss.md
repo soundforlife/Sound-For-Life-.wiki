@@ -1,4 +1,5 @@
 ![](https://www.soundforlife.in/images/resources/logo.png)
+
 **What is hearing loss?**
 Hearing loss is a sudden or gradual decrease in your hearing ability. It can range from mild to severe and can be temporary, or permanent. Hearing loss is also known as hearing impairment.
 
@@ -37,3 +38,5 @@ Noise and age are the biggest culprits when it comes to hearing loss. Experts (A
 ![](https://cdn-images-1.medium.com/max/800/1*qTEuHCIqh5I22AHn9Cs5Jg.jpeg)
 
 Age brings changes in ear and these changes can sometimes lead to decreased in hearing. If you've noticed that you can't hear as normal person then it’s required to seek out a hearing test at [Hearing Treatment in Noida](https://www.soundforlife.in/), they will provide solutions to help you out and to cope up with your problems.
+
+Reference By:- https://medium.com/@soundforlife21/how-to-get-rehabilitation-from-hearing-loss-ba093b318100
